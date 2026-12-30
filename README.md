@@ -27,6 +27,8 @@ Outlined below is a breakdown of the hardware componenets considered for this de
 The hardware setup is made up of two board stacked together back to back my a mezzinine connector. There is the main watch board and what I have dubbed the ppg board that has the leds for photoplethysemography.
 ![PPG board](https://github.com/atiaisaac/MakerWatch/blob/main/images/ppg_front.png)
 
+ECAD Forge · [Main watch PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fatiaisaac%2FMakerWatch%2Fblob%2Fmain%2Fhardware%2Fwatch%2Fwatch.kicad_pcb&view=pcb) · [PPG PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fatiaisaac%2FMakerWatch%2Fblob%2Fmain%2Fhardware%2FPPG%2FPPG.kicad_pcb&view=pcb)
+
 ## Software
 The MakerWatch uses a usb-c as the main source of flashing new firmware. However, on the board, there are breakout pads that serve as Serial Wire Debug (SWD) interface for doing other cool stuff like ITM when paired with the right hardware programmer. In this version, wires will have to be soldered onto the pads before use.
 
